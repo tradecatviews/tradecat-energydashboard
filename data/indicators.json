@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:18:40.539080+00:00",
+  "updated": "2026-12-08T07:24:04.309462+00:00",
   "indicators": [
     {
       "name": "3M Treasury Yield",
@@ -26,7 +26,7 @@
       "name": "Yield Curve (10Y-3M)",
       "value": 0.77,
       "unit": "pp",
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "source": "derived"
     }
   ]

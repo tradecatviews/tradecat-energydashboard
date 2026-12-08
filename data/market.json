@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:18:40.539080+00:00",
+  "updated": "2026-12-08T07:24:04.309462+00:00",
   "asset_class_order": [
     "Index",
     "Equity",
@@ -56,8 +56,8 @@
       "symbol": "^N225",
       "asset_class": "Index",
       "region": "Asia",
-      "price": 59944.73,
-      "change_pct": -2.7,
+      "price": 60012.33,
+      "change_pct": 0.65,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -66,8 +66,8 @@
       "symbol": "^HSI",
       "asset_class": "Index",
       "region": "Asia",
-      "price": 22272.52,
-      "change_pct": -1.17,
+      "price": 22607.82,
+      "change_pct": 1.15,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -76,7 +76,7 @@
       "symbol": "^FTSE",
       "asset_class": "Index",
       "region": "Europe",
-      "price": 10976.93,
+      "price": 10976.9,
       "change_pct": 0.01,
       "last_dividend": null,
       "last_dividend_date": null
@@ -146,8 +146,8 @@
       "symbol": "0700.HK",
       "asset_class": "Equity",
       "region": "Asia",
-      "price": 339.2,
-      "change_pct": 1.44,
+      "price": 350.8,
+      "change_pct": 3.42,
       "last_dividend": 5.3,
       "last_dividend_date": "2026-05-15"
     },
@@ -156,8 +156,8 @@
       "symbol": "005930.KS",
       "asset_class": "Equity",
       "region": "Asia",
-      "price": 185500.0,
-      "change_pct": -1.75,
+      "price": 187000.0,
+      "change_pct": 0.81,
       "last_dividend": 4601.0,
       "last_dividend_date": "2026-09-29"
     },
@@ -166,8 +166,8 @@
       "symbol": "BZ=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 89.44,
-      "change_pct": -2.39,
+      "price": 89.54,
+      "change_pct": -0.39,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -176,8 +176,8 @@
       "symbol": "CL=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 81.24,
-      "change_pct": -2.3,
+      "price": 81.2,
+      "change_pct": -0.48,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -186,8 +186,8 @@
       "symbol": "NG=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 3.5,
-      "change_pct": -2.26,
+      "price": 3.54,
+      "change_pct": 1.93,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -196,8 +196,8 @@
       "symbol": "GC=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 3805.7,
-      "change_pct": 0.59,
+      "price": 3811.4,
+      "change_pct": 0.7,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -206,8 +206,8 @@
       "symbol": "SI=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 45.45,
-      "change_pct": -0.51,
+      "price": 46.01,
+      "change_pct": 3.08,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -216,8 +216,8 @@
       "symbol": "HG=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 5.58,
-      "change_pct": -0.03,
+      "price": 5.63,
+      "change_pct": 2.91,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -226,8 +226,8 @@
       "symbol": "BTC-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 47659.22,
-      "change_pct": 2.69,
+      "price": 47310.42,
+      "change_pct": -0.2,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -236,8 +236,8 @@
       "symbol": "ETH-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 1450.65,
-      "change_pct": 1.35,
+      "price": 1432.36,
+      "change_pct": -0.68,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -287,7 +287,7 @@
       "asset_class": "FX",
       "region": "Global",
       "price": 104.65,
-      "change_pct": -0.24,
+      "change_pct": 0.01,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -297,7 +297,7 @@
       "asset_class": "FX",
       "region": "Global",
       "price": 1.09,
-      "change_pct": 0.58,
+      "change_pct": 0.51,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -306,8 +306,8 @@
       "symbol": "USDJPY=X",
       "asset_class": "FX",
       "region": "Global",
-      "price": 160.35,
-      "change_pct": -0.36,
+      "price": 160.41,
+      "change_pct": -0.21,
       "last_dividend": null,
       "last_dividend_date": null
     },
