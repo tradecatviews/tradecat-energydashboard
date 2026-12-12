@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:22:32.604254+00:00",
+  "updated": "2026-12-12T01:59:59.145902+00:00",
   "asset_class_order": [
     "Index",
     "Equity",
@@ -36,8 +36,8 @@
       "symbol": "^DJI",
       "asset_class": "Index",
       "region": "US",
-      "price": 49148.59,
-      "change_pct": -3.13,
+      "price": 48993.88,
+      "change_pct": -0.31,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -46,8 +46,8 @@
       "symbol": "^RUT",
       "asset_class": "Index",
       "region": "US",
-      "price": 2653.03,
-      "change_pct": -2.99,
+      "price": 2646.16,
+      "change_pct": -0.26,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -56,8 +56,8 @@
       "symbol": "^N225",
       "asset_class": "Index",
       "region": "Asia",
-      "price": 57564.61,
-      "change_pct": -3.76,
+      "price": 59814.04,
+      "change_pct": 0.77,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -66,8 +66,8 @@
       "symbol": "^HSI",
       "asset_class": "Index",
       "region": "Asia",
-      "price": 22227.41,
-      "change_pct": -0.88,
+      "price": 22424.43,
+      "change_pct": -0.08,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -76,8 +76,8 @@
       "symbol": "^FTSE",
       "asset_class": "Index",
       "region": "Europe",
-      "price": 10756.07,
-      "change_pct": -1.11,
+      "price": 10877.3,
+      "change_pct": -0.92,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -86,8 +86,8 @@
       "symbol": "^GDAXI",
       "asset_class": "Index",
       "region": "Europe",
-      "price": 25136.61,
-      "change_pct": -1.83,
+      "price": 25605.05,
+      "change_pct": -1.43,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -166,8 +166,8 @@
       "symbol": "BZ=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 83.44,
-      "change_pct": -7.47,
+      "price": 82.74,
+      "change_pct": -8.25,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -176,8 +176,8 @@
       "symbol": "CL=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 77.3,
-      "change_pct": -5.63,
+      "price": 76.95,
+      "change_pct": -6.06,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -186,8 +186,8 @@
       "symbol": "NG=F",
       "asset_class": "Energy",
       "region": "Global",
-      "price": 4.05,
-      "change_pct": 1.79,
+      "price": 4.0,
+      "change_pct": 0.68,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -196,8 +196,8 @@
       "symbol": "GC=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 3756.6,
-      "change_pct": 0.29,
+      "price": 3753.4,
+      "change_pct": 0.2,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -206,8 +206,8 @@
       "symbol": "SI=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 44.21,
-      "change_pct": 0.69,
+      "price": 43.88,
+      "change_pct": -0.04,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -216,8 +216,8 @@
       "symbol": "HG=F",
       "asset_class": "Metals",
       "region": "Global",
-      "price": 5.53,
-      "change_pct": 1.06,
+      "price": 5.49,
+      "change_pct": 0.25,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -226,8 +226,8 @@
       "symbol": "BTC-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 46881.01,
-      "change_pct": 0.01,
+      "price": 47394.0,
+      "change_pct": 1.1,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -236,8 +236,8 @@
       "symbol": "ETH-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 1459.73,
-      "change_pct": 0.81,
+      "price": 1455.69,
+      "change_pct": 0.53,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -286,8 +286,8 @@
       "symbol": "DX-Y.NYB",
       "asset_class": "FX",
       "region": "Global",
-      "price": 105.13,
-      "change_pct": -0.51,
+      "price": 105.49,
+      "change_pct": -0.17,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -297,7 +297,7 @@
       "asset_class": "FX",
       "region": "Global",
       "price": 1.08,
-      "change_pct": -0.57,
+      "change_pct": -1.19,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -306,8 +306,8 @@
       "symbol": "USDJPY=X",
       "asset_class": "FX",
       "region": "Global",
-      "price": 161.26,
-      "change_pct": 0.1,
+      "price": 161.56,
+      "change_pct": 0.29,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -316,8 +316,8 @@
       "symbol": "^VIX",
       "asset_class": "Volatility",
       "region": "US",
-      "price": 25.79,
-      "change_pct": -1.68,
+      "price": 23.25,
+      "change_pct": -11.36,
       "last_dividend": null,
       "last_dividend_date": null
     }
