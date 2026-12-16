@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:00:07.031275+00:00",
+  "updated": "2026-12-16T09:41:48.228315+00:00",
   "macro": {
     "global": [
       {
@@ -59,6 +59,13 @@
         "source": "CNBC Markets"
       },
       {
+        "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+        "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+        "publisher": "MarketWatch.com - Top Stories",
+        "time": "Wed, 16 Dec 2026 09:23:00 GMT",
+        "source": "MarketWatch Top"
+      },
+      {
         "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
         "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
         "publisher": "MarketWatch.com - Top Stories",
@@ -105,13 +112,6 @@
         "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
         "publisher": "MarketWatch.com - Top Stories",
         "time": "Tue, 15 Dec 2026 22:30:00 GMT",
-        "source": "MarketWatch Top"
-      },
-      {
-        "title": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
-        "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-        "publisher": "MarketWatch.com - Top Stories",
-        "time": "Tue, 15 Dec 2026 21:44:00 GMT",
         "source": "MarketWatch Top"
       },
       {
@@ -173,60 +173,95 @@
     ],
     "asia": [
       {
-        "title": "India's top court asks for Air India crash report to be submitted privately",
-        "link": "https://www.channelnewsasia.com/asia/indias-top-court-asks-air-india-crash-report-submitted-privately-6719381",
+        "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+        "link": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 11:32:43 +0800",
+        "time": "Wed, 16 Dec 2026 17:36:34 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "SpaceX reports small fire at Starbase test site in Texas, none injured",
-        "link": "https://www.channelnewsasia.com/business/spacex-reports-small-fire-starbase-test-site-in-texas-none-injured-6719356",
+        "title": "Britain's Tesco to trial grocery deliveries by drone",
+        "link": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 11:16:17 +0800",
+        "time": "Wed, 16 Dec 2026 17:27:30 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reports",
-        "link": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-acknowledged-more-affairs-foreigners-6719036",
+        "title": "Bank of Korea governor warns relocation from Seoul would undermine independence, credibility",
+        "link": "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 10:45:00 +0800",
+        "time": "Wed, 16 Dec 2026 16:54:43 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "Hong Kong securities regulator urges tighter client data safeguards as breaches rise",
-        "link": "https://www.channelnewsasia.com/business/hong-kong-securities-regulator-urges-tighter-client-data-safeguards-breaches-rise-6719236",
+        "title": "EU has right to vet small deals, but was too late in Nvidia case, court says",
+        "link": "https://www.channelnewsasia.com/business/eu-has-right-vet-small-deals-was-too-late-in-nvidia-case-court-says-6720041",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 10:43:17 +0800",
+        "time": "Wed, 16 Dec 2026 16:44:31 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "China's economy limps towards year-end as trade risks mount",
-        "link": "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491",
+        "title": "Japan's Nidec files half-year report; auditor withholds opinion",
+        "link": "https://www.channelnewsasia.com/business/japans-nidec-files-half-year-report-auditor-withholds-opinion-6719961",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 09:16:44 +0800",
+        "time": "Wed, 16 Dec 2026 16:00:35 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
-        "link": "https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031",
+        "title": "Australia's Woolworths says online shopping down until 2027 after hack",
+        "link": "https://www.channelnewsasia.com/world/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 08:53:50 +0800",
+        "time": "Wed, 16 Dec 2026 14:26:00 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "Japan Dec manufacturing activity hits four-month high, PMI shows",
-        "link": "https://www.channelnewsasia.com/business/japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows-6719001",
+        "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+        "link": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 08:32:34 +0800",
+        "time": "Wed, 16 Dec 2026 14:08:59 +0800",
         "source": "CNA Business"
       },
       {
-        "title": "Lynx Software hires Goldman to explore sale, sources say",
-        "link": "https://www.channelnewsasia.com/business/lynx-software-hires-goldman-explore-sale-sources-say-6718981",
+        "title": "EU's Starlink rival to offer alternative to Starshield, Eutelsat CEO says",
+        "link": "https://www.channelnewsasia.com/business/eus-starlink-rival-offer-alternative-starshield-eutelsat-ceo-says-6719761",
         "publisher": "Latest News",
-        "time": "Wed, 16 Dec 2026 08:18:25 +0800",
+        "time": "Wed, 16 Dec 2026 14:07:13 +0800",
         "source": "CNA Business"
+      },
+      {
+        "title": "China\u2019s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
+        "link": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs",
+        "publisher": "Business - South China Morning Post",
+        "time": "Wed, 16 Dec 2026 08:12:59 +0000",
+        "source": "SCMP Business"
+      },
+      {
+        "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+        "publisher": "Business - South China Morning Post",
+        "time": "Wed, 16 Dec 2026 07:53:42 +0000",
+        "source": "SCMP Business"
+      },
+      {
+        "title": "Why China\u2019s 10-year bond yield has fallen to a record low",
+        "link": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
+        "publisher": "Business - South China Morning Post",
+        "time": "Wed, 16 Dec 2026 07:02:50 +0000",
+        "source": "SCMP Business"
+      },
+      {
+        "title": "Citadel Securities CEO joins calls for justice over slain Chinese chef",
+        "link": "https://www.scmp.com/business/banking-finance/article/3378250/citadel-securities-ceo-joins-wall-street-crypto-calls-justice-over-slain-chinese-chef",
+        "publisher": "Business - South China Morning Post",
+        "time": "Wed, 16 Dec 2026 05:00:16 +0000",
+        "source": "SCMP Business"
+      },
+      {
+        "title": "Big Short\u2019s Michael Burry: China tech firms valued lower than even Depression-era stocks",
+        "link": "https://www.scmp.com/business/china-business/article/3378252/big-shorts-michael-burry-china-tech-firms-valued-lower-even-depression-era-stocks",
+        "publisher": "Business - South China Morning Post",
+        "time": "Wed, 16 Dec 2026 04:15:41 +0000",
+        "source": "SCMP Business"
       },
       {
         "title": "Companies rethink cross-border growth strategies amid heightened volatility and uncertainty",
@@ -236,7 +271,7 @@
         "source": "SCMP Business"
       },
       {
-        "title": "China\u2019s securities regulator launches probe into solar power tycoon Zhu Gongshan",
+        "title": "GCL Technology shares plunge 25% as China probes solar power tycoon Zhu Gongshan",
         "link": "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan",
         "publisher": "Business - South China Morning Post",
         "time": "Wed, 16 Dec 2026 00:00:37 +0000",
@@ -250,50 +285,8 @@
         "source": "SCMP Business"
       },
       {
-        "title": "US fried chicken chain Popeyes ramps up China expansion with 17 new stores in December",
-        "link": "https://www.scmp.com/business/china-business/article/3378160/us-fried-chicken-chain-popeyes-ramps-china-expansion-17-new-stores-december",
-        "publisher": "Business - South China Morning Post",
-        "time": "Tue, 15 Dec 2026 23:00:09 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "The Live Conversation: How culture, sports and design drive long-term growth",
-        "link": "https://www.scmp.com/presented/business/topics/remarketing/article/3377584/live-conversation-how-culture-sports-and-design-drive-long-term-growth",
-        "publisher": "Business - South China Morning Post",
-        "time": "Tue, 15 Dec 2026 23:00:07 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "Trump\u2019s oil-for-fuels swap with China would be a win-win, analysts say",
-        "link": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
-        "publisher": "Business - South China Morning Post",
-        "time": "Tue, 15 Dec 2026 13:00:07 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
-        "link": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
-        "publisher": "Business - South China Morning Post",
-        "time": "Tue, 15 Dec 2026 10:30:11 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out",
-        "link": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out",
-        "publisher": "Business - South China Morning Post",
-        "time": "Tue, 15 Dec 2026 09:00:32 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "China's unofficial 20-fold hike in export charges slows Nepal trade",
-        "link": "https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade",
-        "publisher": "Nikkei Asia",
-        "time": "",
-        "source": "Nikkei Asia"
-      },
-      {
-        "title": "Malaysia's KK Mart bets on 'midnight economy' as it goes public",
-        "link": "https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public",
+        "title": "Indonesia raises rates for fifth time this year as rupiah slumps",
+        "link": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
@@ -306,39 +299,67 @@
         "source": "Nikkei Asia"
       },
       {
-        "title": "Japan records trade deficit for 7th month in a row in November",
-        "link": "https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november",
+        "title": "Australia cyberattacks cause major data leaks, empty store shelves",
+        "link": "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Modi in Brussels to ink EU trade pact after clinching US, Canada deals",
-        "link": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
+        "title": "China's unofficial 20-fold hike in export charges slows Nepal trade",
+        "link": "https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "South Korea can't shake shadow of 2024 martial law decree",
-        "link": "https://asia.nikkei.com/politics/south-korea-can-t-shake-shadow-of-2024-martial-law-decree",
+        "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
+        "link": "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Nidec delisting could derail activist lawsuit against Japanese company",
-        "link": "https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company",
+        "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
+        "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Japan's young, wealthy shoppers splurge as middle class tightens belts",
-        "link": "https://asia.nikkei.com/economy/japan-s-young-wealthy-shoppers-splurge-as-middle-class-tightens-belts",
+        "title": "Japan's Takaichi speaks with Xi for 90 seconds at G20",
+        "link": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
+      },
+      {
+        "title": "Malaysia's KK Mart bets on 'midnight economy' as it goes public",
+        "link": "https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public",
+        "publisher": "Nikkei Asia",
+        "time": "",
+        "source": "Nikkei Asia"
+      },
+      {
+        "title": "M1 deal is about ending price war and building \u2018national champion\u2019, says incoming StarHub CEO",
+        "link": "https://www.straitstimes.com/business/companies-markets/m1-deal-is-about-ending-price-war-and-building-national-champion-says-incoming-starhub-ceo",
+        "publisher": "The Straits Times World News",
+        "time": "Wed, 16 Dec 2026 14:05:00 +0800",
+        "source": "Straits Times Biz"
+      },
+      {
+        "title": "Taiwan\u2019s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+        "link": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+        "publisher": "The Straits Times World News",
+        "time": "Wed, 16 Dec 2026 12:45:00 +0800",
+        "source": "Straits Times Biz"
+      },
+      {
+        "title": "How workers can recover unpaid salaries and CPF contributions, from employer to tribunal",
+        "link": "https://www.straitstimes.com/business/unpaid-salaries-and-cpf-arrears-what-options-are-available-for-workers-in-singapore",
+        "publisher": "The Straits Times World News",
+        "time": "Wed, 16 Dec 2026 12:08:00 +0800",
+        "source": "Straits Times Biz"
       },
       {
         "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
@@ -376,136 +397,115 @@
         "source": "Straits Times Biz"
       },
       {
-        "title": "Bold moves help Castlery stay profitable amid US trade tariffs",
-        "link": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
-        "publisher": "The Straits Times World News",
-        "time": "Wed, 16 Dec 2026 06:00:00 +0800",
-        "source": "Straits Times Biz"
-      },
-      {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "link": "https://www.straitstimes.com/business/companies-markets/oracle-jumps-but-us-stocks-close-down-as-energy-shares-weigh",
-        "publisher": "The Straits Times World News",
-        "time": "Wed, 16 Dec 2026 05:21:56 +0800",
-        "source": "Straits Times Biz"
-      },
-      {
-        "title": "Armani close to stake sale to L\u2019Oreal, Essilux, valuing group at $7.4 billion, sources say",
-        "link": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
-        "publisher": "The Straits Times World News",
-        "time": "Tue, 15 Dec 2026 22:32:00 +0800",
-        "source": "Straits Times Biz"
-      },
-      {
-        "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
+        "title": "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rentomojo-ultratech-cement-among-5-stocks-on-motilal-oswals-radar-check-target-price/slideshow/136780803.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 08:29:17 +0530",
+        "time": "Wed, 16 Dec 2026 12:07:46 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+        "title": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 08:21:37 +0530",
+        "time": "Wed, 16 Dec 2026 11:09:52 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Dollar holds ground as traders brace for more rate rises",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
+        "title": "Indian bonds tiptoe as oil, US yields turn higher",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 07:48:18 +0530",
+        "time": "Wed, 16 Dec 2026 11:03:26 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Gold eases on prospects of further Fed rate hikes",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
+        "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 07:32:52 +0530",
+        "time": "Wed, 16 Dec 2026 10:53:30 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
+        "title": "HDFC Bank, Maruti among 10 stocks with fresh \u2018buy\u2019 calls offering up to 36% upside",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 07:26:20 +0530",
+        "time": "Wed, 16 Dec 2026 10:30:56 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade lower",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+        "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 07:03:07 +0530",
+        "time": "Wed, 16 Dec 2026 10:27:33 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
+        "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Wed, 16 Dec 2026 06:16:57 +0530",
+        "time": "Wed, 16 Dec 2026 10:27:03 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+        "title": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
         "publisher": "Markets-Economic Times",
-        "time": "Tue, 15 Dec 2026 23:07:25 +0530",
+        "time": "Wed, 16 Dec 2026 10:04:30 +0530",
         "source": "EconomicTimes Mkt"
       },
       {
-        "title": "Mercedes-Benz opens 1st airport customer lounge at Incheon airport",
-        "link": "https://www.koreatimes.co.kr/business/20261216/mercedes-benz-opens-1st-airport-customer-lounge-at-incheon-airport?utm_source=rss",
+        "title": "Woowa Brothers to change name to Baemin for customer convenience",
+        "link": "https://www.koreatimes.co.kr/business/companies/20261216/woowa-brothers-to-change-name-to-baemin-for-customer-convenience?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "Hanwha Ocean returns to midsize gas carrier market after 22 years",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/hanwha-ocean-returns-to-midsize-gas-carrier-market-after-22-years?utm_source=rss",
+        "title": "Daily active users of AI agent Pickle surpasses 1.5 mil. in Korea: data",
+        "link": "https://www.koreatimes.co.kr/business/tech-science/20261216/daily-active-users-of-ai-agent-pickle-surpasses-15-mil-in-korea-data?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "Samsung Electronics wins exclusive appliance deal with US builder Meritage",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/samsung-electronics-wins-exclusive-appliance-deal-with-us-builder-meritage?utm_source=rss",
+        "title": "BOK governor opposes reported plan to relocate central bank from Seoul",
+        "link": "https://www.koreatimes.co.kr/business/banking-finance/20261216/bok-governor-opposes-reported-plan-to-relocate-central-bank-from-seoul?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas?utm_source=rss",
+        "title": "Asiana Airlines fades into aviation history",
+        "link": "https://www.koreatimes.co.kr/business/companies/20261216/asiana-airlines-fades-into-aviation-history?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "Musinsa steps up to keep Seoul's senior workers warm this winter",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/musinsa-steps-up-to-keep-seouls-senior-workers-warm-this-winter?utm_source=rss",
+        "title": "Gov't mulling integrating its free AI services with US AI agent Pickle: science minister",
+        "link": "https://www.koreatimes.co.kr/business/tech-science/20261216/govt-mulling-integrating-its-free-ai-services-with-us-ai-agent-pickle-science-minister?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "'X The League' creator bets on social media for new K-brand marketplace",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/x-the-league-creator-bets-on-social-media-for-new-k-brand-marketplace?utm_source=rss",
+        "title": "Global Commerce Summit to explore AI-driven trade, market strategies",
+        "link": "https://www.koreatimes.co.kr/business/companies/20261216/global-commerce-summit-to-explore-ai-driven-trade-market-strategies?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "Book to carry KCCI chairman's questions on Korean economy beyond his tenure",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261216/book-to-carry-kcci-chairmans-questions-on-korean-economy-beyond-his-tenure?utm_source=rss",
+        "title": "Lotte-KAIST Design Center opens",
+        "link": "https://www.koreatimes.co.kr/business/companies/20261216/lotte-kaist-design-center-opens?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       },
       {
-        "title": "Naver joins agentic AI race with Bird assistant",
-        "link": "https://www.koreatimes.co.kr/business/tech-science/20261216/naver-joins-agentic-ai-race-with-bird-assistant?utm_source=rss",
+        "title": "Woori Bank strives to showcase Korea's modern financial history",
+        "link": "https://www.koreatimes.co.kr/business/banking-finance/20261216/woori-bank-strives-to-showcase-koreas-modern-financial-history?utm_source=rss",
         "publisher": "Korea Times News",
-        "time": "Wed, 16 Dec 2026 03:57:02 GMT",
+        "time": "Wed, 16 Dec 2026 09:37:03 GMT",
         "source": "Korea Times Biz"
       }
     ]
@@ -589,40 +589,40 @@
     ],
     "^DJI": [
       {
-        "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
-        "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+        "title": "The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now.",
+        "link": "https://www.fool.com/investing/2026/12/16/the-dow-plunged-3-000-points-in-4-days-jpmorgan-warns-the-fed-could-make-it-worse-here-s-what-to-do-now/?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Wed, 16 Dec 2026 03:45:51 +0000"
+        "time": "Wed, 16 Dec 2026 09:23:03 +0000"
       },
       {
-        "title": "Review & Preview: Wiped Out",
-        "link": "https://finance.yahoo.com/m/985c696f-1980-3834-a3b6-145957bd08c4/review-%26-preview%3A-wiped-out.html?.tsrc=rss",
+        "title": "Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next?",
+        "link": "https://beincrypto.com/nikkei-death-cross-boj-rate-hike/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Wed, 16 Dec 2026 00:55:00 +0000"
+        "time": "Wed, 16 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
-        "link": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/?.tsrc=rss",
+        "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+        "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Tue, 15 Dec 2026 22:30:58 +0000"
+        "time": "Wed, 16 Dec 2026 04:09:47 +0000"
       },
       {
-        "title": "V.F. (VFC) Stock Moves -1.30%: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/v-f-vfc-stock-moves-221503460.html?.tsrc=rss",
+        "title": "U.S. stock futures rebound as tech finds footing after bruising losses",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Tue, 15 Dec 2026 22:15:03 +0000"
+        "time": "Wed, 16 Dec 2026 01:45:53 +0000"
       },
       {
-        "title": "M/I Homes (MHO) Dips More Than Broader Market: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/m-homes-mho-dips-more-221503458.html?.tsrc=rss",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+        "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Tue, 15 Dec 2026 22:15:03 +0000"
+        "time": "Wed, 16 Dec 2026 09:36:40 +0000"
       },
       {
-        "title": "Waste Management (WM) Stock Moves -1.18%: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-stock-moves-221503186.html?.tsrc=rss",
+        "title": "The Nasdaq Is in Correction Territory, While the S&P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom",
+        "link": "https://www.fool.com/investing/2026/12/16/the-nasdaq-in-correction-territory-while-sp-500-and-dow-border-on-it-history-says-no-stock-indexes-close-to-a-bottom/?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Tue, 15 Dec 2026 22:15:03 +0000"
+        "time": "Wed, 16 Dec 2026 09:25:01 +0000"
       }
     ],
     "^RUT": [
@@ -665,6 +665,12 @@
     ],
     "^N225": [
       {
+        "title": "Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next?",
+        "link": "https://beincrypto.com/nikkei-death-cross-boj-rate-hike/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^N225 News",
+        "time": "Wed, 16 Dec 2026 06:00:00 +0000"
+      },
+      {
         "title": "BC-Nikkei 225 Futures",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013581.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^N225 News",
@@ -693,12 +699,6 @@
         "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-4-195024709.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^N225 News",
         "time": "Thu, 10 Dec 2026 19:50:24 +0000"
-      },
-      {
-        "title": "Nvidia Outlook Damps Asian Stock Markets",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-outlook-damps-asian-stock-103524654.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^N225 News",
-        "time": "Wed, 09 Dec 2026 10:35:24 +0000"
       }
     ],
     "^HSI": [
@@ -741,6 +741,12 @@
     ],
     "^FTSE": [
       {
+        "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071057021.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^FTSE News",
+        "time": "Wed, 16 Dec 2026 07:10:57 +0000"
+      },
+      {
         "title": "AstraZeneca\u2019s Rhythm deal adds multibillion-dollar obesity franchise, Jefferies says",
         "link": "https://www.proactiveinvestors.com/companies/news/1103569/astrazeneca-s-rhythm-deal-adds-multibillion-dollar-obesity-franchise-jefferies-says-1103569.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^FTSE News",
@@ -759,12 +765,6 @@
         "time": "Mon, 14 Dec 2026 07:06:23 +0000"
       },
       {
-        "title": "UK Stock Market Today: FTSE 100 Futures Slide On Global Tech Funding Concerns",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-070854043.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^FTSE News",
-        "time": "Fri, 11 Dec 2026 07:08:54 +0000"
-      },
-      {
         "title": "Ceres Power Holdings And 2 British Growth Stocks To Watch",
         "link": "https://finance.yahoo.com/markets/stocks/articles/ceres-power-holdings-2-british-191305489.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^FTSE News",
@@ -778,6 +778,12 @@
       }
     ],
     "^GDAXI": [
+      {
+        "title": "World stocks fall after losses in major technology stocks deepen on Wall St",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^GDAXI News",
+        "time": "Wed, 16 Dec 2026 04:28:00 +0000"
+      },
       {
         "title": "European shares continue decline after hot U.S. core PPI ahead  of ECB",
         "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html?.tsrc=rss",
@@ -797,60 +803,54 @@
         "time": "Thu, 10 Dec 2026 08:49:44 +0000"
       },
       {
+        "title": "European shares slide for 5th session to 2-week lows amid AI woes",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^GDAXI News",
+        "time": "Wed, 16 Dec 2026 08:41:49 +0000"
+      },
+      {
         "title": "European stocks edge higher as oil rebounds from four-month lows",
         "link": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^GDAXI News",
         "time": "Mon, 14 Dec 2026 09:35:51 +0000"
-      },
-      {
-        "title": "European shares close at 2-week lows as AI financing rout hammers tech",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^GDAXI News",
-        "time": "Fri, 11 Dec 2026 08:43:19 +0000"
-      },
-      {
-        "title": "US Fed, ECB Outlooks Weigh on European Bourses Midday",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/us-fed-ecb-outlooks-weigh-114320703.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^GDAXI News",
-        "time": "Thu, 10 Dec 2026 11:43:20 +0000"
       }
     ],
     "NVDA": [
       {
-        "title": "Michael Burry Says 2027 Bear Market Warning \u2018Sounds Familiarish\u2019 \u2014 Jim Cramer Shares 3 Rules To Survive The Rout",
-        "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-2027-bear-market-warning-familiarish-jim-cramer-3-rules-survive-rout/cN56MA3RaRE?.tsrc=rss",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+        "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:45:41 +0000"
-      },
-      {
-        "title": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:42:11 +0000"
+        "time": "Wed, 16 Dec 2026 09:36:40 +0000"
       },
       {
         "title": "Asian stocks extend selling as traders eye more rate hikes",
         "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:37:57 +0000"
+        "time": "Wed, 16 Dec 2026 08:31:56 +0000"
       },
       {
-        "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-        "link": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?.tsrc=rss",
+        "title": "Where Will Nvidia Stock Be in 3 Years?",
+        "link": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:20:02 +0000"
+        "time": "Wed, 16 Dec 2026 08:30:02 +0000"
       },
       {
-        "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
+        "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+        "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:15:52 +0000"
+        "time": "Wed, 16 Dec 2026 08:06:36 +0000"
       },
       {
-        "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
-        "link": "https://stocktwits.com/news-articles/markets/equity/why-did-nvda-stla-usar-stocks-plunge-to-52-week-lows-today/cN56txpRaR2?.tsrc=rss",
+        "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
+        "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Wed, 16 Dec 2026 02:13:52 +0000"
+        "time": "Wed, 16 Dec 2026 08:05:02 +0000"
+      },
+      {
+        "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp?.tsrc=rss",
+        "publisher": "Yahoo! Finance: NVDA News",
+        "time": "Wed, 16 Dec 2026 07:44:36 +0000"
       }
     ],
     "TSLA": [
@@ -923,13 +923,37 @@
         "time": "Tue, 15 Dec 2026 23:00:00 +0000"
       },
       {
-        "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html?.tsrc=rss",
+        "title": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+        "link": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss",
         "publisher": "Yahoo! Finance: AAPL News",
-        "time": "Tue, 15 Dec 2026 21:45:04 +0000"
+        "time": "Tue, 15 Dec 2026 22:05:24 +0000"
       }
     ],
     "MSFT": [
+      {
+        "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+        "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Wed, 16 Dec 2026 09:07:02 +0000"
+      },
+      {
+        "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Wed, 16 Dec 2026 08:56:14 +0000"
+      },
+      {
+        "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+        "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Wed, 16 Dec 2026 07:50:00 +0000"
+      },
+      {
+        "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+        "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Wed, 16 Dec 2026 06:03:27 +0000"
+      },
       {
         "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
         "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
@@ -941,30 +965,6 @@
         "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
         "publisher": "Yahoo! Finance: MSFT News",
         "time": "Tue, 15 Dec 2026 22:39:16 +0000"
-      },
-      {
-        "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-        "link": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Tue, 15 Dec 2026 22:30:00 +0000"
-      },
-      {
-        "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-        "link": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Tue, 15 Dec 2026 21:53:50 +0000"
-      },
-      {
-        "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-moves-1-214502679.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Tue, 15 Dec 2026 21:45:02 +0000"
-      },
-      {
-        "title": "Microsoft Stock Called Oversold After Service Outages",
-        "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Tue, 15 Dec 2026 21:18:56 +0000"
       }
     ],
     "AMZN": [
@@ -975,34 +975,34 @@
         "time": "Tue, 15 Dec 2026 22:17:45 +0000"
       },
       {
+        "title": "Amazon expands 30-minute delivery service to 300 US locations",
+        "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AMZN News",
+        "time": "Wed, 16 Dec 2026 09:07:51 +0000"
+      },
+      {
+        "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AMZN News",
+        "time": "Wed, 16 Dec 2026 08:56:14 +0000"
+      },
+      {
+        "title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AMZN News",
+        "time": "Wed, 16 Dec 2026 07:39:00 +0000"
+      },
+      {
+        "title": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+        "link": "https://finance.yahoo.com/technology/ai/articles/merifund-capital-management-monitors-nsa-054000818.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AMZN News",
+        "time": "Wed, 16 Dec 2026 05:40:00 +0000"
+      },
+      {
         "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
         "link": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
         "publisher": "Yahoo! Finance: AMZN News",
         "time": "Wed, 16 Dec 2026 02:56:41 +0000"
-      },
-      {
-        "title": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
-        "link": "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: AMZN News",
-        "time": "Tue, 15 Dec 2026 23:08:00 +0000"
-      },
-      {
-        "title": "Amazon\u2019s 30-Minute Delivery Service Spreads to 300+ US Cities",
-        "link": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: AMZN News",
-        "time": "Tue, 15 Dec 2026 23:07:05 +0000"
-      },
-      {
-        "title": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
-        "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
-        "publisher": "Yahoo! Finance: AMZN News",
-        "time": "Tue, 15 Dec 2026 22:50:56 +0000"
-      },
-      {
-        "title": "Cipher Digital Is the Real Winner in Nvidia\u2019s 364-Day Deal With Amazon",
-        "link": "https://www.tikr.com/blog/cipher-digital-is-the-real-winner-in-nvidias-364-day-deal-with-amazon?ref=yahoofinance&tlnk=yf-261215-p3rvhh8g&.tsrc=rss",
-        "publisher": "Yahoo! Finance: AMZN News",
-        "time": "Tue, 15 Dec 2026 22:39:13 +0000"
       }
     ],
     "0700.HK": [
@@ -1121,40 +1121,40 @@
     ],
     "CL=F": [
       {
-        "title": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
-        "link": "https://finance.yahoo.com/energy/articles/oil-holds-near-4-mth-023629502.html?.tsrc=rss",
+        "title": "Japan's MOL expects war-inflated crude tanker rates to last into 2027",
+        "link": "http://www.intellinews.com/japans-mol-expects-war-inflated-crude-tanker-rates-to-last-into-2027/?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Wed, 16 Dec 2026 02:36:29 +0000"
+        "time": "Wed, 16 Dec 2026 09:06:44 +0000"
       },
       {
-        "title": "How Lower Oil Prices Will Impact Halliburton Stock Investors",
-        "link": "https://finance.yahoo.com/energy/articles/lower-oil-prices-impact-halliburton-001405497.html?.tsrc=rss",
+        "title": "UK inflation holds steady, keeping BoE rate hike odds in focus",
+        "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-holds-3-6-074010468.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Wed, 16 Dec 2026 00:14:05 +0000"
+        "time": "Wed, 16 Dec 2026 07:40:10 +0000"
       },
       {
-        "title": "Here's What You Need to Know About Trading Tokenized Crude Oil on Bullish",
-        "link": "https://www.barchart.com/story/news/9299141/here-s-what-you-need-to-know-about-trading-tokenized-crude-oil-on-bullish?.tsrc=rss",
+        "title": "Japan\u2019s Crude Oil Import Prices Soar 82% to Record High",
+        "link": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Tue, 15 Dec 2026 21:46:01 +0000"
+        "time": "Wed, 16 Dec 2026 07:30:00 +0000"
       },
       {
-        "title": "US Equity Markets End Lower Amid Broad Declines Led by Interest-Rate Sensitive Sectors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-214530503.html?.tsrc=rss",
+        "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
+        "link": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Tue, 15 Dec 2026 21:45:30 +0000"
+        "time": "Wed, 16 Dec 2026 05:56:23 +0000"
       },
       {
-        "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
-        "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-wipes.html?.tsrc=rss",
+        "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
+        "link": "https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Tue, 15 Dec 2026 21:31:31 +0000"
+        "time": "Wed, 16 Dec 2026 05:00:00 +0000"
       },
       {
-        "title": "TSX Closer: Index Falls for Fourth Straight Session as Lower Oil Prices Weigh on Energy Stocks",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-fourth-212428951.html?.tsrc=rss",
+        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
+        "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Tue, 15 Dec 2026 21:24:28 +0000"
+        "time": "Wed, 16 Dec 2026 04:50:25 +0000"
       }
     ],
     "NG=F": [
@@ -1197,6 +1197,30 @@
     ],
     "GC=F": [
       {
+        "title": "Year in review: Alkane Resources targets gold expansion in 2027",
+        "link": "https://finance.yahoo.com/video/review-alkane-resources-targets-gold-071529162.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: GC=F News",
+        "time": "Wed, 16 Dec 2026 07:15:29 +0000"
+      },
+      {
+        "title": "Can You Get a Gold Loan Against Hallmarked and Non-Hallmarked Gold Jewellery?",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-loan-against-hallmarked-non-063500167.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: GC=F News",
+        "time": "Wed, 16 Dec 2026 06:35:00 +0000"
+      },
+      {
+        "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: GC=F News",
+        "time": "Wed, 16 Dec 2026 04:29:47 +0000"
+      },
+      {
+        "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+        "link": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: GC=F News",
+        "time": "Wed, 16 Dec 2026 04:23:00 +0000"
+      },
+      {
         "title": "Year in review: Carnavale strikes new gold zones as Kookynie advances in 2027",
         "link": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: GC=F News",
@@ -1207,30 +1231,6 @@
         "link": "https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/?.tsrc=rss",
         "publisher": "Yahoo! Finance: GC=F News",
         "time": "Tue, 15 Dec 2026 23:53:00 +0000"
-      },
-      {
-        "title": "Wesdome Extends Modelled Mishi Gold System by 70% to 3.4 Kilometres, Signalling District-Scale Growth Potential at Eagle River",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/wesdome-extends-modelled-mishi-gold-232100228.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: GC=F News",
-        "time": "Tue, 15 Dec 2026 23:21:00 +0000"
-      },
-      {
-        "title": "Osisko Gold Provides Update on the Cariboo Gold Project",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/osisko-gold-provides-cariboo-gold-231500212.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: GC=F News",
-        "time": "Tue, 15 Dec 2026 23:15:00 +0000"
-      },
-      {
-        "title": "Austral Gold Extends Los Nanos and Starts Drilling at Juncal",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/austral-gold-extends-los-nanos-230500014.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: GC=F News",
-        "time": "Tue, 15 Dec 2026 23:05:00 +0000"
-      },
-      {
-        "title": "Q-Gold Resources Becomes a Signatory to the International Cyanide Management Code",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/q-gold-resources-becomes-signatory-223000748.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: GC=F News",
-        "time": "Tue, 15 Dec 2026 22:30:00 +0000"
       }
     ],
     "SI=F": [
@@ -1311,43 +1311,49 @@
     ],
     "BTC-USD": [
       {
-        "title": "A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
-        "link": "https://beincrypto.com/bitcoin-whale-40x-long-liquidation-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Robert Kiyosaki's New Doomsday Call Backfires as Critics Ask Where the Crash Is",
+        "link": "https://beincrypto.com/kiyosaki-historic-stock-crash-critics/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Wed, 16 Dec 2026 02:45:00 +0000"
+        "time": "Wed, 16 Dec 2026 09:24:54 +0000"
       },
       {
-        "title": "Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
-        "link": "https://beincrypto.com/bitcoin-etf-inflows-survive-price-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
+        "link": "https://beincrypto.com/bitcoin-oldest-coins-record-month/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Wed, 16 Dec 2026 01:13:19 +0000"
+        "time": "Wed, 16 Dec 2026 09:00:00 +0000"
       },
       {
-        "title": "Bitcoin Price Prediction: How High Can BTC Go in 2027?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/bitcoin-price-prediction-how-high-can-btc-go-in-2027/?.tsrc=rss",
+        "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Wed, 16 Dec 2026 00:23:22 +0000"
+        "time": "Wed, 16 Dec 2026 08:08:43 +0000"
       },
       {
-        "title": "Prediction: What Could $10,000 in XRP Be Worth by 2030?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/prediction-what-could-10000-in-xrp-be-worth-by-2030/?.tsrc=rss",
+        "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
+        "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Wed, 16 Dec 2026 00:07:43 +0000"
+        "time": "Wed, 16 Dec 2026 08:00:09 +0000"
       },
       {
-        "title": "Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry\u2019s BTC Valuation Criticism",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/is-bitcoin-really-worth-less-than-1000-claude-responds-to-michael-burrys-btc-valuation-criticism/?.tsrc=rss",
+        "title": "Bitcoin Could Face \u2018A Bad Time Next Year\u2019 If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns",
+        "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-deadline-scaramucci-warning/cNdGbJuRaRN?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Tue, 15 Dec 2026 23:17:37 +0000"
+        "time": "Wed, 16 Dec 2026 07:26:33 +0000"
       },
       {
-        "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
+        "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019",
+        "link": "https://stocktwits.com/news-articles/markets/equity/mstr-stock-crashes-to-52-week-low-strategy-strc-issuance-we-did-over-issue/cN56C0GRaR0?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Tue, 15 Dec 2026 22:02:35 +0000"
+        "time": "Wed, 16 Dec 2026 06:18:56 +0000"
       }
     ],
     "ETH-USD": [
+      {
+        "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Wed, 16 Dec 2026 08:08:43 +0000"
+      },
       {
         "title": "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time",
         "link": "https://beincrypto.com/ethereum-staking-exit-queue-eip-8061/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
@@ -1377,12 +1383,6 @@
         "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
         "publisher": "Yahoo! Finance: ETH-USD News",
         "time": "Tue, 15 Dec 2026 22:02:35 +0000"
-      },
-      {
-        "title": "Does Donald Trump Support XRP? What His Public Statements Show",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/does-donald-trump-support-xrp-what-his-public-statements-show/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Tue, 15 Dec 2026 21:20:06 +0000"
       }
     ],
     "TLT": [
@@ -1539,6 +1539,24 @@
     ],
     "DX-Y.NYB": [
       {
+        "title": "Are precious metals poised for another rally? BTIG points to two key signals",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/precious-metals-poised-another-rally-082948388.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: DX-Y.NYB News",
+        "time": "Wed, 16 Dec 2026 08:29:48 +0000"
+      },
+      {
+        "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+        "link": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: DX-Y.NYB News",
+        "time": "Wed, 16 Dec 2026 05:42:45 +0000"
+      },
+      {
+        "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: DX-Y.NYB News",
+        "time": "Wed, 16 Dec 2026 04:29:47 +0000"
+      },
+      {
         "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
         "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
         "publisher": "Yahoo! Finance: DX-Y.NYB News",
@@ -1555,24 +1573,6 @@
         "link": "https://www.barchart.com/story/news/9297845/dollar-erases-early-gains-as-crude-prices-and-bond-yields-fall?.tsrc=rss",
         "publisher": "Yahoo! Finance: DX-Y.NYB News",
         "time": "Tue, 15 Dec 2026 20:40:12 +0000"
-      },
-      {
-        "title": "History is on Bitcoin's side if the U.S. dollar slips",
-        "link": "https://www.thestreet.com/crypto/markets/history-is-on-bitcoins-side-if-the-u-s-dollar-slips?.tsrc=rss",
-        "publisher": "Yahoo! Finance: DX-Y.NYB News",
-        "time": "Tue, 15 Dec 2026 20:00:00 +0000"
-      },
-      {
-        "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/marc-benioff-says-ai-taking-233008123.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: DX-Y.NYB News",
-        "time": "Tue, 15 Dec 2026 23:30:08 +0000"
-      },
-      {
-        "title": "3 US Stocks Built For Higher Interest Rates And A Stronger Dollar",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-higher-231805465.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: DX-Y.NYB News",
-        "time": "Tue, 15 Dec 2026 23:18:05 +0000"
       }
     ],
     "EURUSD=X": [
