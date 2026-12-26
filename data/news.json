@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:07:28.906524+00:00",
+  "updated": "2026-12-26T02:00:31.910540+00:00",
   "macro": {
     "global": [
       {
@@ -59,10 +59,31 @@
         "source": "CNBC Markets"
       },
       {
+        "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "publisher": "MarketWatch.com - Top Stories",
+        "time": "Fri, 25 Dec 2026 20:30:00 GMT",
+        "source": "MarketWatch Top"
+      },
+      {
+        "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "publisher": "MarketWatch.com - Top Stories",
+        "time": "Fri, 25 Dec 2026 20:12:00 GMT",
+        "source": "MarketWatch Top"
+      },
+      {
+        "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+        "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+        "publisher": "MarketWatch.com - Top Stories",
+        "time": "Fri, 25 Dec 2026 19:15:00 GMT",
+        "source": "MarketWatch Top"
+      },
+      {
         "title": "Is it fair to ask a family member for a loan right before Christmas?",
         "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
         "publisher": "MarketWatch.com - Top Stories",
-        "time": "Fri, 25 Dec 2026 14:30:00 GMT",
+        "time": "Fri, 25 Dec 2026 18:33:00 GMT",
         "source": "MarketWatch Top"
       },
       {
@@ -70,13 +91,6 @@
         "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
         "publisher": "MarketWatch.com - Top Stories",
         "time": "Fri, 25 Dec 2026 13:30:00 GMT",
-        "source": "MarketWatch Top"
-      },
-      {
-        "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-        "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-        "publisher": "MarketWatch.com - Top Stories",
-        "time": "Fri, 25 Dec 2026 12:30:00 GMT",
         "source": "MarketWatch Top"
       },
       {
@@ -98,20 +112,6 @@
         "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
         "publisher": "MarketWatch.com - Top Stories",
         "time": "Thu, 24 Dec 2026 21:03:00 GMT",
-        "source": "MarketWatch Top"
-      },
-      {
-        "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-        "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-        "publisher": "MarketWatch.com - Top Stories",
-        "time": "Thu, 24 Dec 2026 21:00:00 GMT",
-        "source": "MarketWatch Top"
-      },
-      {
-        "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-        "publisher": "MarketWatch.com - Top Stories",
-        "time": "Thu, 24 Dec 2026 20:30:00 GMT",
         "source": "MarketWatch Top"
       },
       {
@@ -173,6 +173,20 @@
     ],
     "asia": [
       {
+        "title": "Commentary: Luxury needs to shrink or die in new China",
+        "link": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846",
+        "publisher": "Latest News",
+        "time": "Sat, 26 Dec 2026 08:13:00 +0800",
+        "source": "CNA Business"
+      },
+      {
+        "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+        "link": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161",
+        "publisher": "Latest News",
+        "time": "Sat, 26 Dec 2026 00:34:33 +0800",
+        "source": "CNA Business"
+      },
+      {
         "title": "Uzbek president promises banking privatisations and IPOs in 2027",
         "link": "https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
         "publisher": "Latest News",
@@ -215,18 +229,18 @@
         "source": "CNA Business"
       },
       {
-        "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-        "link": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
-        "publisher": "Latest News",
-        "time": "Fri, 25 Dec 2026 06:47:24 +0800",
-        "source": "CNA Business"
+        "title": "Why Hong Kong-based expats are looking to build up overseas property portfolios",
+        "link": "https://www.scmp.com/business/article/3379304/why-hong-kong-based-expats-are-looking-build-overseas-property-portfolios",
+        "publisher": "Business - South China Morning Post",
+        "time": "Sat, 26 Dec 2026 02:00:11 +0000",
+        "source": "SCMP Business"
       },
       {
-        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-        "link": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-        "publisher": "Latest News",
-        "time": "Fri, 25 Dec 2026 05:43:49 +0800",
-        "source": "CNA Business"
+        "title": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
+        "link": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
+        "publisher": "Business - South China Morning Post",
+        "time": "Fri, 25 Dec 2026 23:00:09 +0000",
+        "source": "SCMP Business"
       },
       {
         "title": "Repair and insurance obstacles challenge Chinese EV makers overseas",
@@ -271,74 +285,67 @@
         "source": "SCMP Business"
       },
       {
-        "title": "Hong Kong student housing investment boom set to continue in 2027 amid sustained demand",
-        "link": "https://www.scmp.com/property/hong-kong-china/article/3379242/hong-kong-student-housing-investment-boom-set-continue-2027-amid-sustained-demand",
-        "publisher": "Business - South China Morning Post",
-        "time": "Thu, 24 Dec 2026 10:00:12 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "HKMA warns lenders to stay alert over holidays amid wave of cyber incidents",
-        "link": "https://www.scmp.com/business/banking-finance/article/3379255/hkma-warns-lenders-stay-alert-over-holidays-amid-wave-cyber-incidents",
-        "publisher": "Business - South China Morning Post",
-        "time": "Thu, 24 Dec 2026 08:41:07 +0000",
-        "source": "SCMP Business"
-      },
-      {
-        "title": "Thai Airways appoints company veteran as first female CEO",
-        "link": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
+        "title": "Stronger cryptography is key to building US alliances in Asia and beyond",
+        "link": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-        "link": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
+        "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+        "link": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "10 ways Asia could come unstuck in 2027",
-        "link": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
+        "title": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+        "link": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Editor's Choice: News that shook Asia in 2026",
-        "link": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
+        "title": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+        "link": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
-        "link": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods",
+        "title": "Taiwan's 'family friendly' tech industry holds back working moms",
+        "link": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
-        "link": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise",
+        "title": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+        "link": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
-        "link": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+        "title": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
+        "link": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
       },
       {
-        "title": "Visual investigation: How location data is siphoned in Japan",
-        "link": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan",
+        "title": "Japan greenlights draft budget with record spending hikes",
+        "link": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
         "publisher": "Nikkei Asia",
         "time": "",
         "source": "Nikkei Asia"
+      },
+      {
+        "title": "Which is better for retirement: Rental income or high CPF LIFE payouts",
+        "link": "https://www.straitstimes.com/business/invest/which-is-better-for-retirement-rental-income-or-high-cpf-life-payouts",
+        "publisher": "The Straits Times World News",
+        "time": "Sat, 26 Dec 2026 05:00:00 +0800",
+        "source": "Straits Times Biz"
       },
       {
         "title": "Honda weighs acquiring small stake in Nissan",
@@ -387,13 +394,6 @@
         "link": "https://www.straitstimes.com/business/sgx-listed-etfs-book-inflows-of-11-2b-surging-past-2025s-total-as-aum-hits-18-7b",
         "publisher": "The Straits Times World News",
         "time": "Thu, 24 Dec 2026 16:07:00 +0800",
-        "source": "Straits Times Biz"
-      },
-      {
-        "title": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
-        "link": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
-        "publisher": "The Straits Times World News",
-        "time": "Thu, 24 Dec 2026 14:15:00 +0800",
         "source": "Straits Times Biz"
       },
       {
@@ -451,11 +451,24 @@
         "publisher": "Markets-Economic Times",
         "time": "Fri, 25 Dec 2026 08:41:31 +0530",
         "source": "EconomicTimes Mkt"
+      },
+      {
+        "title": "Korea's esports industry grows, but teams struggle financially",
+        "link": "https://www.koreatimes.co.kr/business/others/20261226/koreas-esports-industry-grows-but-teams-struggle-financially?utm_source=rss",
+        "publisher": "Korea Times News",
+        "time": "Sat, 26 Dec 2026 01:57:02 GMT",
+        "source": "Korea Times Biz"
       }
     ]
   },
   "by_ticker": {
     "SPY": [
+      {
+        "title": "5 Stocks That Historically Rally After Christmas",
+        "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "publisher": "Yahoo! Finance: SPY News",
+        "time": "Fri, 25 Dec 2026 16:32:57 +0000"
+      },
       {
         "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
         "link": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/?.tsrc=rss",
@@ -469,28 +482,22 @@
         "time": "Wed, 23 Dec 2026 16:33:45 +0000"
       },
       {
-        "title": "Is RSP's Cushion Worth A Longer Wait Than SPY?",
-        "link": "https://www.trefis.com/stock/rsp/articles/637941/is-rsp-s-cushion-worth-a-longer-wait-than-spy/2026-12-23?.tsrc=rss",
+        "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+        "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss",
         "publisher": "Yahoo! Finance: SPY News",
-        "time": "Wed, 23 Dec 2026 14:40:04 +0000"
+        "time": "Fri, 25 Dec 2026 20:59:03 +0000"
       },
       {
-        "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
-        "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss",
+        "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+        "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
         "publisher": "Yahoo! Finance: SPY News",
-        "time": "Fri, 25 Dec 2026 13:36:04 +0000"
+        "time": "Fri, 25 Dec 2026 20:32:44 +0000"
       },
       {
-        "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-        "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+        "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+        "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
         "publisher": "Yahoo! Finance: SPY News",
-        "time": "Thu, 24 Dec 2026 23:48:01 +0000"
-      },
-      {
-        "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-        "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: SPY News",
-        "time": "Thu, 24 Dec 2026 17:13:25 +0000"
+        "time": "Fri, 25 Dec 2026 18:32:33 +0000"
       }
     ],
     "QQQ": [
@@ -539,6 +546,12 @@
         "time": "Fri, 25 Dec 2026 00:22:28 +0000"
       },
       {
+        "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+        "link": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^DJI News",
+        "time": "Fri, 25 Dec 2026 16:50:02 +0000"
+      },
+      {
         "title": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
         "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
@@ -559,12 +572,6 @@
       {
         "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
         "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^DJI News",
-        "time": "Thu, 24 Dec 2026 22:15:04 +0000"
-      },
-      {
-        "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^DJI News",
         "time": "Thu, 24 Dec 2026 22:15:04 +0000"
       }
@@ -609,16 +616,16 @@
     ],
     "^N225": [
       {
+        "title": "BC-Nikkei 225 Futures",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233014438.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ^N225 News",
+        "time": "Fri, 25 Dec 2026 23:30:14 +0000"
+      },
+      {
         "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/nikkei-falls-chipmaking-shares-track-035003996.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: ^N225 News",
         "time": "Fri, 25 Dec 2026 03:50:03 +0000"
-      },
-      {
-        "title": "BC-Nikkei 225 Futures",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013600.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ^N225 News",
-        "time": "Thu, 24 Dec 2026 23:30:13 +0000"
       },
       {
         "title": "China-US Trade Outlook, Soft Crude Prices Lift Asian Stock Marlets",
@@ -761,43 +768,61 @@
     ],
     "NVDA": [
       {
-        "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-        "link": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html?.tsrc=rss",
+        "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 14:00:00 +0000"
+        "time": "Sat, 26 Dec 2026 01:20:02 +0000"
       },
       {
-        "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
-        "link": "https://www.fool.com/investing/2026/12/25/if-a-bear-market-is-coming-history-says-investors-who-avoid-this-1-mistake-will-win-out/?.tsrc=rss",
+        "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+        "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 15:50:01 +0000"
+        "time": "Fri, 25 Dec 2026 22:25:01 +0000"
       },
       {
-        "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-        "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
+        "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+        "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 15:38:42 +0000"
+        "time": "Fri, 25 Dec 2026 22:25:01 +0000"
       },
       {
-        "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-        "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/?.tsrc=rss",
+        "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+        "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 14:20:02 +0000"
+        "time": "Fri, 25 Dec 2026 21:02:45 +0000"
       },
       {
-        "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
-        "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/?.tsrc=rss",
+        "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+        "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 13:52:18 +0000"
+        "time": "Fri, 25 Dec 2026 20:32:44 +0000"
       },
       {
-        "title": "SpaceX\u2019s GPU \u201cPayback Period Is So Short\u201d Its Chips Pay for Themselves in a Year, per Travis Kalanick. What\u2019s the Catch?",
-        "link": "https://www.tikr.com/blog/spacexs-gpu-payback-period-is-so-short-its-chips-pay-for-themselves-in-a-year-per-travis-kalanick-whats-the-catch?ref=yahoofinance&tlnk=yf-261225-j657q5vg&.tsrc=rss",
+        "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+        "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/?.tsrc=rss",
         "publisher": "Yahoo! Finance: NVDA News",
-        "time": "Fri, 25 Dec 2026 13:37:09 +0000"
+        "time": "Fri, 25 Dec 2026 20:28:02 +0000"
       }
     ],
     "TSLA": [
+      {
+        "title": "Tesla's new $29,990 car comes with an expensive catch",
+        "link": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
+        "publisher": "Yahoo! Finance: TSLA News",
+        "time": "Fri, 25 Dec 2026 19:03:00 +0000"
+      },
+      {
+        "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+        "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: TSLA News",
+        "time": "Fri, 25 Dec 2026 17:07:17 +0000"
+      },
+      {
+        "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+        "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: TSLA News",
+        "time": "Fri, 25 Dec 2026 16:42:46 +0000"
+      },
       {
         "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
         "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
@@ -815,27 +840,15 @@
         "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
         "publisher": "Yahoo! Finance: TSLA News",
         "time": "Fri, 25 Dec 2026 09:30:02 +0000"
-      },
-      {
-        "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-        "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: TSLA News",
-        "time": "Fri, 25 Dec 2026 03:05:01 +0000"
-      },
-      {
-        "title": "Uber founder sends Elon Musk a rare message",
-        "link": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab?.tsrc=rss",
-        "publisher": "Yahoo! Finance: TSLA News",
-        "time": "Fri, 25 Dec 2026 02:37:00 +0000"
-      },
-      {
-        "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-        "link": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: TSLA News",
-        "time": "Fri, 25 Dec 2026 01:30:04 +0000"
       }
     ],
     "AAPL": [
+      {
+        "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+        "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AAPL News",
+        "time": "Fri, 25 Dec 2026 21:48:35 +0000"
+      },
       {
         "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
         "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
@@ -865,53 +878,53 @@
         "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
         "publisher": "Yahoo! Finance: AAPL News",
         "time": "Thu, 24 Dec 2026 21:57:02 +0000"
-      },
-      {
-        "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-        "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: AAPL News",
-        "time": "Thu, 24 Dec 2026 21:20:02 +0000"
       }
     ],
     "MSFT": [
+      {
+        "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Fri, 25 Dec 2026 19:07:40 +0000"
+      },
+      {
+        "title": "VIG Pays Quarterly. WisdomTree\u2019s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+        "link": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Fri, 25 Dec 2026 17:33:18 +0000"
+      },
+      {
+        "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+        "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Fri, 25 Dec 2026 16:07:57 +0000"
+      },
+      {
+        "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
+        "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Fri, 25 Dec 2026 16:07:10 +0000"
+      },
+      {
+        "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
+        "link": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm&.tsrc=rss",
+        "publisher": "Yahoo! Finance: MSFT News",
+        "time": "Fri, 25 Dec 2026 15:50:30 +0000"
+      },
       {
         "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance",
         "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: MSFT News",
         "time": "Fri, 25 Dec 2026 14:50:45 +0000"
-      },
-      {
-        "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-        "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw&.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Fri, 25 Dec 2026 12:36:23 +0000"
-      },
-      {
-        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-        "link": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Fri, 25 Dec 2026 12:32:01 +0000"
-      },
-      {
-        "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-        "link": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc&.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Fri, 25 Dec 2026 12:18:28 +0000"
-      },
-      {
-        "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-        "link": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Fri, 25 Dec 2026 09:12:17 +0000"
-      },
-      {
-        "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
-        "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: MSFT News",
-        "time": "Fri, 25 Dec 2026 04:42:40 +0000"
       }
     ],
     "AMZN": [
+      {
+        "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+        "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: AMZN News",
+        "time": "Fri, 25 Dec 2026 22:07:07 +0000"
+      },
       {
         "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
         "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
@@ -941,12 +954,6 @@
         "link": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57&.tsrc=rss",
         "publisher": "Yahoo! Finance: AMZN News",
         "time": "Fri, 25 Dec 2026 12:07:52 +0000"
-      },
-      {
-        "title": "AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own the AI Trade Regardless",
-        "link": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss",
-        "publisher": "Yahoo! Finance: AMZN News",
-        "time": "Fri, 25 Dec 2026 12:06:23 +0000"
       }
     ],
     "0700.HK": [
@@ -989,10 +996,22 @@
     ],
     "005930.KS": [
       {
+        "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From \u20b9458 a Month, Smart LED at \u20b9685, Google TV at \u20b9748 and 55-Inch Samsung Ultra HD at \u20b92,939",
+        "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: 005930.KS News",
+        "time": "Fri, 25 Dec 2026 22:42:00 +0000"
+      },
+      {
         "title": "Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%",
         "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-earns-99-profit-chips-191751497.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: 005930.KS News",
         "time": "Thu, 24 Dec 2026 19:17:51 +0000"
+      },
+      {
+        "title": "Samsung Austin Chip Campus Lands $330M Upgrade, State Grant",
+        "link": "https://www.credaily.com/briefs/samsung-austin-chip-campus-lands-330m-upgrade-state-grant/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: 005930.KS News",
+        "time": "Thu, 24 Dec 2026 17:58:14 +0000"
       },
       {
         "title": "Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)",
@@ -1011,18 +1030,6 @@
         "link": "https://finance.yahoo.com/markets/articles/electric-dryers-market-forecast-grow-154900627.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: 005930.KS News",
         "time": "Wed, 23 Dec 2026 15:49:00 +0000"
-      },
-      {
-        "title": "Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says",
-        "link": "https://finance.yahoo.com/healthcare/articles/biogen-novartis-violated-eu-competition-144543754.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: 005930.KS News",
-        "time": "Wed, 23 Dec 2026 14:45:43 +0000"
-      },
-      {
-        "title": "Can Intel's Tie-Up With Samsung Drive Growth in AI-Powered Networks?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/intels-tie-samsung-drive-growth-140600152.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: 005930.KS News",
-        "time": "Wed, 23 Dec 2026 14:06:00 +0000"
       }
     ],
     "BZ=F": [
@@ -1065,6 +1072,12 @@
     ],
     "CL=F": [
       {
+        "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+        "link": "https://finance.yahoo.com/energy/articles/nigeria-become-oil-powerhouse-clean-200000833.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: CL=F News",
+        "time": "Fri, 25 Dec 2026 20:00:00 +0000"
+      },
+      {
         "title": "Strong Earnings Report Lifted Natera (NTRA) in Q3",
         "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-report-lifted-natera-150632681.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
@@ -1081,12 +1094,6 @@
         "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016009.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: CL=F News",
         "time": "Thu, 24 Dec 2026 20:00:16 +0000"
-      },
-      {
-        "title": "Dollar Slips as Stocks Rally and Crude Prices Fall",
-        "link": "https://www.barchart.com/story/news/9431616/dollar-slips-as-stocks-rally-and-crude-prices-fall?.tsrc=rss",
-        "publisher": "Yahoo! Finance: CL=F News",
-        "time": "Thu, 24 Dec 2026 19:57:30 +0000"
       },
       {
         "title": "Here\u2019s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
@@ -1141,6 +1148,12 @@
     ],
     "GC=F": [
       {
+        "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
+        "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: GC=F News",
+        "time": "Fri, 25 Dec 2026 23:38:00 +0000"
+      },
+      {
         "title": "Gold Is Heading for Its Worst Year Since 2013\u20142 Ways to Play It in 2027",
         "link": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "publisher": "Yahoo! Finance: GC=F News",
@@ -1169,12 +1182,6 @@
         "link": "https://finance.yahoo.com/markets/commodities/articles/gold-softer-dollar-3-funds-120912193.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: GC=F News",
         "time": "Fri, 25 Dec 2026 12:09:12 +0000"
-      },
-      {
-        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-        "publisher": "Yahoo! Finance: GC=F News",
-        "time": "Fri, 25 Dec 2026 11:11:01 +0000"
       }
     ],
     "SI=F": [
@@ -1217,6 +1224,18 @@
     ],
     "HG=F": [
       {
+        "title": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-may-001149639.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: HG=F News",
+        "time": "Sat, 26 Dec 2026 00:11:49 +0000"
+      },
+      {
+        "title": "AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market",
+        "link": "https://finance.yahoo.com/technology/articles/t-t-retiring-copper-lines-160712290.html?.tsrc=rss",
+        "publisher": "Yahoo! Finance: HG=F News",
+        "time": "Fri, 25 Dec 2026 16:07:12 +0000"
+      },
+      {
         "title": "Why Growing Power Demand Makes Commodities A Portfolio Play",
         "link": "https://finance.yahoo.com/video/why-growing-power-demand-makes-183813784.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: HG=F News",
@@ -1239,94 +1258,82 @@
         "link": "https://www.proactiveinvestors.com/companies/news/1104083/domestic-metals-to-resume-smart-creek-drilling-in-february-as-first-assays-approach-1104083.html?.tsrc=rss",
         "publisher": "Yahoo! Finance: HG=F News",
         "time": "Thu, 24 Dec 2026 14:20:00 +0000"
-      },
-      {
-        "title": "Cyprium Metals draws US$25 million as Nifty copper restart advances",
-        "link": "https://www.proactiveinvestors.com/companies/news/1104056/cyprium-metals-draws-us-25-million-as-nifty-copper-restart-advances-1104056.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: HG=F News",
-        "time": "Wed, 23 Dec 2026 23:08:00 +0000"
-      },
-      {
-        "title": "Small Caps Watch: ASX small caps extend gains as copper funding and critical minerals drilling feature",
-        "link": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html?.tsrc=rss",
-        "publisher": "Yahoo! Finance: HG=F News",
-        "time": "Wed, 23 Dec 2026 23:00:00 +0000"
       }
     ],
     "BTC-USD": [
       {
-        "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
-        "link": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss",
+        "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
+        "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 15:13:47 +0000"
+        "time": "Fri, 25 Dec 2026 19:37:00 +0000"
       },
       {
-        "title": "What Has Bitcoin Historically Done in the 30 Days After Christmas?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/what-has-bitcoin-historically-done-in-the-30-days-after-christmas/?.tsrc=rss",
+        "title": "Metaplanet\u2019s Major Shareholder Cuts Stake Below 10% after Selling 18.8M Shares",
+        "link": "https://www.cryptoprowl.com/releases/metaplanets-major-shareholder-cuts-stake-below-10-after-selling-188m-shares-8541?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 14:25:51 +0000"
+        "time": "Fri, 25 Dec 2026 19:36:00 +0000"
       },
       {
-        "title": "Why Bitcoin\u2019s Strongest Protection May Not Suit Someone With Only $50 of BTC",
-        "link": "https://unchainedcrypto.com/why-bitcoins-strongest-protection-may-not-suit-someone-with-only-50-of-btc/?.tsrc=rss",
+        "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
+        "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 14:15:00 +0000"
+        "time": "Fri, 25 Dec 2026 19:32:00 +0000"
       },
       {
-        "title": "Bitcoin\u2019s Biggest Crashes Ranked \u2014 How Long Did BTC Take to Recover?",
-        "link": "https://www.ccn.com/news/crypto/bitcoins-biggest-crashes-ranked-how-long-did-btc-take-recover/?.tsrc=rss",
+        "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+        "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 14:07:15 +0000"
+        "time": "Fri, 25 Dec 2026 18:03:01 +0000"
       },
       {
-        "title": "If you invested $1,000 in Bitcoin, gold last Christmas, here\u2019s what it\u2019s worth today",
-        "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-bitcoin-gold-last-christmas-heres-what-its-worth-today?.tsrc=rss",
+        "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 13:37:53 +0000"
+        "time": "Fri, 25 Dec 2026 17:53:52 +0000"
       },
       {
-        "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
-        "link": "https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/?.tsrc=rss",
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
         "publisher": "Yahoo! Finance: BTC-USD News",
-        "time": "Fri, 25 Dec 2026 13:28:02 +0000"
+        "time": "Fri, 25 Dec 2026 17:01:38 +0000"
       }
     ],
     "ETH-USD": [
+      {
+        "title": "Onyx says it stopped 99.85% of a 6 billion XCN exploit, with $29,200 lost",
+        "link": "https://cryptonews.com/news/onyx-xcn-exploit-bridge-99-85-contained/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Fri, 25 Dec 2026 22:26:15 +0000"
+      },
+      {
+        "title": "Coinbase confirms exploit",
+        "link": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Fri, 25 Dec 2026 17:38:39 +0000"
+      },
+      {
+        "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Fri, 25 Dec 2026 17:01:38 +0000"
+      },
+      {
+        "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
+        "link": "https://cryptonews.com/news/initia-exploit-shortfall-cover-chain-halted/?.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Fri, 25 Dec 2026 16:13:06 +0000"
+      },
+      {
+        "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+        "link": "https://beincrypto.com/coinbase-christmas-hack-q3-profit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "publisher": "Yahoo! Finance: ETH-USD News",
+        "time": "Fri, 25 Dec 2026 16:02:37 +0000"
+      },
       {
         "title": "Crypto\u2019s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
         "link": "https://www.ccn.com/news/crypto/crypto-christmas-wishlist-2027-market-recovery/?.tsrc=rss",
         "publisher": "Yahoo! Finance: ETH-USD News",
         "time": "Fri, 25 Dec 2026 13:07:16 +0000"
-      },
-      {
-        "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-        "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Fri, 25 Dec 2026 12:20:02 +0000"
-      },
-      {
-        "title": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
-        "link": "https://www.ccn.com/news/crypto/1000-bitcoin-ethereum-xrp-worth-next-christmas/?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Fri, 25 Dec 2026 12:07:16 +0000"
-      },
-      {
-        "title": "Aave Just Put a Speed Limit on Crypto Lending",
-        "link": "https://thewolfden.substack.com/p/aaves-15-million-speed-limit-is-good?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Fri, 25 Dec 2026 12:01:54 +0000"
-      },
-      {
-        "title": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
-        "link": "https://beincrypto.com/starknet-price-rally-bitcoin-miners-vote/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Fri, 25 Dec 2026 11:19:51 +0000"
-      },
-      {
-        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-        "publisher": "Yahoo! Finance: ETH-USD News",
-        "time": "Fri, 25 Dec 2026 11:11:01 +0000"
       }
     ],
     "TLT": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:07:28.906524+00:00",
+  "updated": "2026-12-26T02:00:31.910540+00:00",
   "asset_class_order": [
     "Index",
     "Equity",
@@ -226,8 +226,8 @@
       "symbol": "BTC-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 49343.2,
-      "change_pct": 0.32,
+      "price": 49990.67,
+      "change_pct": 1.63,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -236,8 +236,8 @@
       "symbol": "ETH-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 1570.96,
-      "change_pct": 0.7,
+      "price": 1589.46,
+      "change_pct": 1.89,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -297,7 +297,7 @@
       "asset_class": "FX",
       "region": "Global",
       "price": 1.07,
-      "change_pct": 0.39,
+      "change_pct": -0.26,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -306,8 +306,8 @@
       "symbol": "USDJPY=X",
       "asset_class": "FX",
       "region": "Global",
-      "price": 161.8,
-      "change_pct": -0.01,
+      "price": 161.81,
+      "change_pct": 0.12,
       "last_dividend": null,
       "last_dividend_date": null
     },
