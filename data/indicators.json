@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-31T16:54:10.941081+00:00",
+  "updated": "2027-01-01T02:24:56.783917+00:00",
   "indicators": [
     {
       "name": "3M Treasury Yield",
-      "value": 4.3,
+      "value": 4.31,
       "unit": "%",
       "asof": "2026-12-31",
       "source": "CBOE"
     },
     {
       "name": "10Y Treasury Yield",
-      "value": 5.19,
+      "value": 5.2,
       "unit": "%",
       "asof": "2026-12-31",
       "source": "CBOE"
@@ -26,7 +26,7 @@
       "name": "Yield Curve (10Y-3M)",
       "value": 0.89,
       "unit": "pp",
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "source": "derived"
     }
   ]
