@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:00:00.298685+00:00",
+  "updated": "2027-01-02T02:24:18.365877+00:00",
   "asset_class_order": [
     "Index",
     "Equity",
@@ -226,8 +226,8 @@
       "symbol": "BTC-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 49097.1,
-      "change_pct": -0.46,
+      "price": 47276.53,
+      "change_pct": -4.15,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -236,8 +236,8 @@
       "symbol": "ETH-USD",
       "asset_class": "Crypto",
       "region": "Global",
-      "price": 1614.27,
-      "change_pct": 1.04,
+      "price": 1547.76,
+      "change_pct": -3.12,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -297,7 +297,7 @@
       "asset_class": "FX",
       "region": "Global",
       "price": 1.06,
-      "change_pct": -0.43,
+      "change_pct": -0.3,
       "last_dividend": null,
       "last_dividend_date": null
     },
@@ -306,8 +306,8 @@
       "symbol": "USDJPY=X",
       "asset_class": "FX",
       "region": "Global",
-      "price": 162.55,
-      "change_pct": 0.08,
+      "price": 162.43,
+      "change_pct": -0.19,
       "last_dividend": null,
       "last_dividend_date": null
     },
